@@ -5,6 +5,7 @@ const porta = 3000;
 const tarefas = [
   { id: 1, nome: "Lavar louças" },
   { id: 2, nome: "Comprar uma RTX 5090" },
+  { id: 3, nome: "Fazer o L" }
 ];
 
 const server = http.createServer((requisicao, resposta) => {
@@ -33,6 +34,7 @@ const server = http.createServer((requisicao, resposta) => {
 
         const tarefaCriada = {
           id: tarefas.length + 1,
+          // ta errado essa bomba o certo é novaTarefa.nome
           nome: novaTarefa.titulo,
         };
 
